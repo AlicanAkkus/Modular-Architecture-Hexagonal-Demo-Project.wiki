@@ -21,3 +21,10 @@
 
 ./gradlew clean test
 ```
+
+**3. Generate contract tests**
+```
+# For all apis, no matter what happened on the last build, recreate again
+
+./gradlew clean generateContractTests -Pall --rerun-tasks
+```
